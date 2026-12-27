@@ -1,5 +1,7 @@
 ### 0.2.1 (Next)
 
+* [#19](https://github.com/Maxim-Filimonov/hashie-forbidden_attributes/pull/19): Pin GitHub Actions to commit SHAs, and have Dependabot update ruby-gem-release and its release workflow in one pull request - [@dblock](https://github.com/dblock).
+* [#19](https://github.com/Maxim-Filimonov/hashie-forbidden_attributes/pull/19): Upgrade ruby-gem-release to 0.12.0 - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ### 0.2.0 (2026/11/25)
