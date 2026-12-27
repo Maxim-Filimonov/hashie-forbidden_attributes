@@ -4,6 +4,7 @@ Changelog
 CHANGELOG
 config
 dblock
+Dependabot
 Doubrovkine
 dylanfareed
 Filimonov
@@ -26,4 +27,5 @@ Rebase
 rubocop
 RuboCop
 RubyGems
+SHAs
 YAML
